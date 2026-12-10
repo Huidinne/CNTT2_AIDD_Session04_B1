@@ -47,8 +47,8 @@ Tiêu chí hoàn thành:
 
 ## Tự kiểm trước khi nộp
 
-- [ ] Chạy `node kiem_khung.js bai1.md 3 5`: mọi dòng phải là `ĐẠT` (công cụ chỉ kiểm hình thức).
-- [ ] Có đủ bốn nhãn, đúng thứ tự.
-- [ ] Mục tiêu chỉ nói một việc.
-- [ ] Ràng buộc nói rõ cái gì không được đụng tới.
-- [ ] Mỗi gạch ở Tiêu chí hoàn thành đọc xong biết ngay gõ lệnh gì, thấy gì thì đạt.
+- [✓] Chạy `node kiem_khung.js bai1.md 3 5`: mọi dòng phải là `ĐẠT` (công cụ chỉ kiểm hình thức).
+- [✓] Có đủ bốn nhãn, đúng thứ tự.
+- [✓] Mục tiêu chỉ nói một việc.
+- [✓] Ràng buộc nói rõ cái gì không được đụng tới.
+- [✓] Mỗi gạch ở Tiêu chí hoàn thành đọc xong biết ngay gõ lệnh gì, thấy gì thì đạt.
